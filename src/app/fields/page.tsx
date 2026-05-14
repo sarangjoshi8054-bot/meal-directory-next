@@ -7,7 +7,7 @@ interface Meal {
 }
 
 async function getMeals() {
-  const res = await fetch("http://localhost:3000/api/fields", {
+  const res = await fetch(`${process.env.NEXT_PUBLIC_BASE_URL}/api/fields`, {
     cache: "no-store",
   });
   const data = await res.json();
